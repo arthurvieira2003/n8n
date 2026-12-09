@@ -1,5 +1,5 @@
-x-n8n-image: &n8n-image ${N8N_IMAGE:-copapel/n8n:3.4.0-homolog}
-x-runners-image: &runners-image ${N8N_RUNNERS_IMAGE:-n8nio/runners:3.4.0}
+x-n8n-image: &n8n-image ${N8N_IMAGE:-copapel/n8n:3.5.5}
+x-runners-image: &runners-image ${N8N_RUNNERS_IMAGE:-n8nio/runners:3.5.5}
 
 # ============ blocos reutilizados ============
 x-n8n-common-env: &n8n-common-env
@@ -14,7 +14,7 @@ x-n8n-common-env: &n8n-common-env
   WEBHOOK_URL: http://${N8N_HOST:?N8N_HOST nao definida}/
   GENERIC_TIMEZONE: America/Sao_Paulo
   TZ: America/Sao_Paulo
-  N8N_RELEASE_TYPE: beta
+  N8N_RELEASE_TYPE: stable
   # ---- banco (serviço postgres desta stack) ----
   DB_TYPE: postgresdb
   DB_POSTGRESDB_HOST: postgres
